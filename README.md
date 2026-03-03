@@ -31,6 +31,33 @@ Before `npm start`, make sure `.env` has valid Fabric identity/cert paths and DB
 
 ---
 
+## Directory Structure (Key Paths)
+
+```text
+fabric-samples/
+├── chaincode/
+│   └── asset-registry/
+│       ├── asset-contract.js
+│       ├── index.js
+│       └── package.json
+├── registry-backend/
+│   ├── .env.example
+│   ├── package.json
+│   ├── scripts/
+│   │   └── setup-db.js
+│   └── src/
+│       ├── config.js
+│       ├── eventProcessor.js
+│       ├── fabricClient.js
+│       ├── hash.js
+│       └── server.js
+└── test-network/
+	├── network.sh
+	└── organizations/
+```
+
+---
+
 ## 1) Project Components
 
 - **Fabric test network**: Peers, orderer, channel (`mychannel`), MSP identities.
