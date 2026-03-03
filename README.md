@@ -170,12 +170,12 @@ sequenceDiagram
 'fontSize':'14px'
 }}}%%
 flowchart TD
-	E1[AssetCreated event]
-	E2[OwnershipTransferred event]
-	L[Listener in API]
-	W1[Upsert assets row]
-	W2[Update owner + last_tx_id]
-	PE["Insert processed_events row<br/>(tx_id, event_name, asset_id, payload, block_number)"]
+	E1["AssetCreated"]
+	E2["OwnershipTransferred"]
+	L["API Listener"]
+	W1["Upsert assets"]
+	W2["Update owner + last_tx_id"]
+	PE["Insert processed_events<br/>tx_id, event_name, asset_id,<br/>payload, block_number"]
 
 	E1 --> L
 	E2 --> L
