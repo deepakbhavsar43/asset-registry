@@ -1,0 +1,6 @@
+node_modules/
+dist/
+uploads/
+.env
+.env.org1
+.env.org2

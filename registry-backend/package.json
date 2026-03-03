@@ -1,0 +1,20 @@
+{
+  "name": "registry-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Asset Registry API for invoking Hyperledger Fabric chaincode",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:setup": "node scripts/setup-db.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "fabric-network": "^2.2.20",
+    "multer": "^1.4.5-lts.2",
+    "pg": "^8.19.0",
+    "uuid": "^11.1.0"
+  }
+}
